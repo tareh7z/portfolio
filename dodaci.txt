@@ -1,0 +1,6 @@
+1. Link "Preskoči na sadržaj" na svakoj stranici, da tastaturom ne morate svaki put prolaziti kroz navigaciju.
+2. Vremenska linija "Kako sam, navodno, stigao dovde" na početnoj stranici, od 2026. do 2036. godine.
+3. Odjeljak "Pitanja koja se ne usudite postaviti uživo" s pitanjima i odgovorima na početnoj stranici.
+4. Spisak objava na vrhu bloga sa linkovima na svaku objavu i link za povratak na vrh ispod svake.
+5. Oznaka "Stanje 2026" na svakoj kartici u galeriji, koja pokazuje dokle se s tom željom stvarno stiglo.
+6. Zvučni primjer "Čujte razliku" na stranici Radovi: kako čitač ekrana izgovara dugme bez naziva i dugme s nazivom, uz tekst snimka.

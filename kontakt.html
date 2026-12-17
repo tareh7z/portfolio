@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Kontakt forma i mapa Prirodno-matematičkog fakulteta u Sarajevu.">
+    <title>Kontakt | Tarik Hadžirović, 2036.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a class="veza" href="#sadrzaj">Preskoči na sadržaj</a>
+        <p class="logo">Tarik Hadžirović, 2036.</p>
+        <nav>
+            <ul>
+                <li><a class="veza" href="index.html">Početna</a></li>
+                <li><a class="veza" href="radovi.html">Radovi</a></li>
+                <li><a class="veza" href="blog.html">Blog</a></li>
+                <li><a class="veza aktivna" href="kontakt.html" aria-current="page">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="sadrzaj">
+        <h1>Pišite mi</h1>
+        <p>Ova forma ništa ne šalje: ovo je fakultetski projekat, a ne pošta. Ako mi se stvarno želite javiti, nađite me kao tareh7z na Instagramu ili TikToku. Linkovi su na dnu stranice.</p>
+
+        <form action="kontakt.html" method="get">
+            <fieldset>
+                <legend>Ko mi piše</legend>
+                <div class="polje">
+                    <label for="ime">Ime (obavezno)</label>
+                    <input class="unos" type="text" id="ime" name="ime" required>
+                </div>
+                <div class="polje">
+                    <label for="email">E-mail (obavezno)</label>
+                    <input class="unos" type="email" id="email" name="email" required>
+                </div>
+                <div class="polje">
+                    <label for="godina">Iz koje godine pišete? (od 2026. do 2036.)</label>
+                    <input class="unos" type="number" id="godina" name="godina" min="2026" max="2036">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Šta mi pišete</legend>
+                <div class="polje">
+                    <label for="tema">Tema</label>
+                    <select class="unos" id="tema" name="tema">
+                        <option value="pristupacnost">Pristupačnost</option>
+                        <option value="studije">Studije i programiranje</option>
+                        <option value="pitanje">Pitanje koje se ne usudim postaviti uživo</option>
+                        <option value="nogomet">Željo ili City</option>
+                    </select>
+                </div>
+                <div class="polje">
+                    <label for="poruka">Poruka (obavezno)</label>
+                    <textarea class="unos" id="poruka" name="poruka" rows="5" required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Želite li odgovor?</legend>
+                <div class="izbor">
+                    <input type="radio" id="odgovor-da" name="odgovor" value="da">
+                    <label for="odgovor-da">Da, javite se</label>
+                </div>
+                <div class="izbor">
+                    <input type="radio" id="odgovor-ne" name="odgovor" value="ne">
+                    <label for="odgovor-ne">Ne treba, samo javljam</label>
+                </div>
+            </fieldset>
+
+            <button type="submit">Pošalji poruku</button>
+        </form>
+
+        <section>
+            <h2>Gdje je sve počelo</h2>
+            <p>Prirodno-matematički fakultet u Sarajevu. Ovdje sam 2026. učio kako se prave ovakve stranice, a sad tu, navodno, imam i kabinet.</p>
+            <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=18.3900%2C43.8520%2C18.3990%2C43.8566&amp;layer=mapnik&amp;marker=43.8543%2C18.3945" width="600" height="350" title="Mapa: Prirodno-matematički fakultet u Sarajevu, Zmaja od Bosne 35"></iframe>
+            <a class="veca-mapa" href="https://www.openstreetmap.org/?mlat=43.8543&amp;mlon=18.3945#map=17/43.8543/18.3945">Otvori veću mapu na OpenStreetMapu</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2036. Tarik Hadžirović (napisano 2026.)</p>
+        <div class="linkovi">
+            <a href="https://github.com/tareh7z">GitHub</a>
+            <a href="https://www.instagram.com/tareh7z/">Instagram</a>
+            <a href="https://www.tiktok.com/@tareh7z">TikTok</a>
+        </div>
+    </footer>
+</body>
+</html>
